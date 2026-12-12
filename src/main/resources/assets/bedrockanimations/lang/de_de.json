@@ -10,5 +10,18 @@
 	"screen.bedrockanimations.offset_x": "Seitlich: %s",
 	"screen.bedrockanimations.offset_y": "Höhe: %s",
 	"screen.bedrockanimations.offset_z": "Tiefe: %s",
-	"screen.bedrockanimations.sweep": "Schwungbogen: %s"
+	"screen.bedrockanimations.sweep": "Schwungbogen: %s",
+	"screen.bedrockanimations.tab_features": "Funktionen",
+	"screen.bedrockanimations.tab_pose": "Pose & Schwung",
+	"screen.bedrockanimations.f_swing": "Schlagkurve: %s",
+	"screen.bedrockanimations.f_cooldown": "Kein Cooldown-Absenken: %s",
+	"screen.bedrockanimations.f_reequip": "Kein erneutes Hochfahren: %s",
+	"screen.bedrockanimations.f_pose": "Pose & Schwungbogen: %s",
+	"screen.bedrockanimations.scale": "Größe: %s",
+	"screen.bedrockanimations.roll": "Neigung: %s",
+	"screen.bedrockanimations.snap": "Schlagtempo: %s",
+	"screen.bedrockanimations.preset_default": "Standard",
+	"screen.bedrockanimations.preset_java": "Java-Werte",
+	"screen.bedrockanimations.pose_hint": "Werte gelten für die Haupthand und spiegeln sich automatisch",
+	"key.bedrockanimations.quick_toggle": "Schnell an/aus"
 }

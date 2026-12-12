@@ -18,7 +18,8 @@ public abstract class PlayerEntityMixin {
 
 	@Inject(method = "getAttackCooldownProgress", at = @At("HEAD"), cancellable = true)
 	private void bedrockanimations$noCooldownVisuals(float baseTime, CallbackInfoReturnable<Float> cir) {
-		if (BedrockConfig.get().enabled && (Object) this instanceof ClientPlayerEntity) {
+		BedrockConfig config = BedrockConfig.get();
+		if (config.enabled && config.noCooldownDip && (Object) this instanceof ClientPlayerEntity) {
 			cir.setReturnValue(1.0F);
 		}
 	}

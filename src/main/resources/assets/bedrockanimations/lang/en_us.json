@@ -10,5 +10,18 @@
 	"screen.bedrockanimations.offset_x": "Sideways: %s",
 	"screen.bedrockanimations.offset_y": "Height: %s",
 	"screen.bedrockanimations.offset_z": "Depth: %s",
-	"screen.bedrockanimations.sweep": "Swing arc: %s"
+	"screen.bedrockanimations.sweep": "Swing arc: %s",
+	"screen.bedrockanimations.tab_features": "Features",
+	"screen.bedrockanimations.tab_pose": "Pose & Swing",
+	"screen.bedrockanimations.f_swing": "Swing curve: %s",
+	"screen.bedrockanimations.f_cooldown": "No cooldown dip: %s",
+	"screen.bedrockanimations.f_reequip": "No re-equip: %s",
+	"screen.bedrockanimations.f_pose": "Pose & swing arc: %s",
+	"screen.bedrockanimations.scale": "Size: %s",
+	"screen.bedrockanimations.roll": "Tilt: %s",
+	"screen.bedrockanimations.snap": "Swing speed: %s",
+	"screen.bedrockanimations.preset_default": "Default",
+	"screen.bedrockanimations.preset_java": "Java values",
+	"screen.bedrockanimations.pose_hint": "Values apply to the main hand and mirror automatically",
+	"key.bedrockanimations.quick_toggle": "Quick toggle"
 }
