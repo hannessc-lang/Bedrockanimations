@@ -1,0 +1,10 @@
+{
+	"key.category.bedrockanimations.main": "Bedrock Animations",
+	"key.bedrockanimations.open_menu": "Einstellungsmenü öffnen",
+	"screen.bedrockanimations.title": "Bedrock Animations",
+	"screen.bedrockanimations.toggle": "Bedrock-Animationen: %s",
+	"screen.bedrockanimations.on": "AN",
+	"screen.bedrockanimations.off": "AUS",
+	"screen.bedrockanimations.status_on": "Aktiv: Bedrock-Schlag- und Item-Animation",
+	"screen.bedrockanimations.status_off": "Inaktiv: Original-Verhalten von Java Edition"
+}

@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 1,
+	"id": "bedrockanimations",
+	"version": "${version}",
+	"name": "Bedrock Animations",
+	"description": "Bildet Kampf- und Interaktionsanimationen der Bedrock Edition in Java nach. Per Keybind-Menü ein- und ausschaltbar.",
+	"authors": ["Bedrock Animations"],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.bedrockanimations.BedrockAnimationsClient"
+		]
+	},
+	"mixins": [
+		"bedrockanimations.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

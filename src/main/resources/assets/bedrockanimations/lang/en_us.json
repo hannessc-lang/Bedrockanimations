@@ -1,0 +1,10 @@
+{
+	"key.category.bedrockanimations.main": "Bedrock Animations",
+	"key.bedrockanimations.open_menu": "Open settings menu",
+	"screen.bedrockanimations.title": "Bedrock Animations",
+	"screen.bedrockanimations.toggle": "Bedrock animations: %s",
+	"screen.bedrockanimations.on": "ON",
+	"screen.bedrockanimations.off": "OFF",
+	"screen.bedrockanimations.status_on": "Active: Bedrock swing and item animation",
+	"screen.bedrockanimations.status_off": "Inactive: original Java Edition behavior"
+}
