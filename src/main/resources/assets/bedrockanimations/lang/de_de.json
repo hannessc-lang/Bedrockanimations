@@ -6,5 +6,9 @@
 	"screen.bedrockanimations.on": "AN",
 	"screen.bedrockanimations.off": "AUS",
 	"screen.bedrockanimations.status_on": "Aktiv: Bedrock-Schlag- und Item-Animation",
-	"screen.bedrockanimations.status_off": "Inaktiv: Original-Verhalten von Java Edition"
+	"screen.bedrockanimations.status_off": "Inaktiv: Original-Verhalten von Java Edition",
+	"screen.bedrockanimations.offset_x": "Seitlich: %s",
+	"screen.bedrockanimations.offset_y": "Höhe: %s",
+	"screen.bedrockanimations.offset_z": "Tiefe: %s",
+	"screen.bedrockanimations.sweep": "Schwungbogen: %s"
 }

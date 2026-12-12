@@ -3,9 +3,12 @@ package dev.bedrockanimations;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.gui.screen.Screen;
 import net.minecraft.client.gui.widget.ButtonWidget;
+import net.minecraft.client.gui.widget.SliderWidget;
 import net.minecraft.screen.ScreenTexts;
 import net.minecraft.text.Text;
 import net.minecraft.util.Formatting;
+
+import java.util.function.Consumer;
 
 /** Einstellungsmenü mit AN/AUS-Schalter. Speichert sofort. */
 public class BedrockConfigScreen extends Screen {
@@ -36,8 +39,14 @@ public class BedrockConfigScreen extends Screen {
 			button.setMessage(toggleLabel());
 		}).dimensions(cx - 100, cy - 10, 200, 20).build());
 
+		BedrockConfig c = BedrockConfig.get();
+		this.addDrawableChild(new ConfigSlider(cx - 100, cy + 16, 200, 20, "screen.bedrockanimations.offset_x", -0.4, 0.4, c.offsetX, v -> c.offsetX = v));
+		this.addDrawableChild(new ConfigSlider(cx - 100, cy + 40, 200, 20, "screen.bedrockanimations.offset_y", -0.5, 0.3, c.offsetY, v -> c.offsetY = v));
+		this.addDrawableChild(new ConfigSlider(cx - 100, cy + 64, 200, 20, "screen.bedrockanimations.offset_z", -0.5, 0.3, c.offsetZ, v -> c.offsetZ = v));
+		this.addDrawableChild(new ConfigSlider(cx - 100, cy + 88, 200, 20, "screen.bedrockanimations.sweep", 0.0, 1.5, c.sweep, v -> c.sweep = v));
+
 		this.addDrawableChild(ButtonWidget.builder(ScreenTexts.DONE, button -> this.close())
-				.dimensions(cx - 100, cy + 20, 200, 20).build());
+				.dimensions(cx - 100, cy + 116, 200, 20).build());
 	}
 
 	@Override
@@ -55,8 +64,40 @@ public class BedrockConfigScreen extends Screen {
 
 	@Override
 	public void close() {
+		BedrockConfig.get().save();
 		if (this.client != null) {
 			this.client.setScreen(this.parent);
+		}
+	}
+
+	/** Regler für einen Zahlenwert der Konfiguration. */
+	private static final class ConfigSlider extends SliderWidget {
+		private final String key;
+		private final double min;
+		private final double max;
+		private final Consumer<Float> setter;
+
+		ConfigSlider(int x, int y, int width, int height, String key, double min, double max, double current, Consumer<Float> setter) {
+			super(x, y, width, height, Text.empty(), (current - min) / (max - min));
+			this.key = key;
+			this.min = min;
+			this.max = max;
+			this.setter = setter;
+			this.updateMessage();
+		}
+
+		private double actual() {
+			return this.min + (this.max - this.min) * this.value;
+		}
+
+		@Override
+		protected void updateMessage() {
+			this.setMessage(Text.translatable(this.key, String.format("%.2f", this.actual())));
+		}
+
+		@Override
+		protected void applyValue() {
+			this.setter.accept((float) this.actual());
 		}
 	}
 }

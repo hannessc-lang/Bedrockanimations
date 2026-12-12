@@ -6,5 +6,9 @@
 	"screen.bedrockanimations.on": "ON",
 	"screen.bedrockanimations.off": "OFF",
 	"screen.bedrockanimations.status_on": "Active: Bedrock swing and item animation",
-	"screen.bedrockanimations.status_off": "Inactive: original Java Edition behavior"
+	"screen.bedrockanimations.status_off": "Inactive: original Java Edition behavior",
+	"screen.bedrockanimations.offset_x": "Sideways: %s",
+	"screen.bedrockanimations.offset_y": "Height: %s",
+	"screen.bedrockanimations.offset_z": "Depth: %s",
+	"screen.bedrockanimations.sweep": "Swing arc: %s"
 }

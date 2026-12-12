@@ -22,6 +22,15 @@ public final class BedrockConfig {
 
 	public boolean enabled = true;
 
+	/** Seitlicher Versatz des Items (positiv = weiter zum Rand der jeweiligen Hand). */
+	public float offsetX = 0.10F;
+	/** Höhenversatz des Items (negativ = tiefer). */
+	public float offsetY = -0.12F;
+	/** Zusätzliche Tiefe (negativ = weiter weg). */
+	public float offsetZ = 0.0F;
+	/** Stärke des seitlichen Schwungbogens (0 = Java-Original). */
+	public float sweep = 0.6F;
+
 	public static BedrockConfig get() {
 		return instance;
 	}
