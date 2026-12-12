@@ -30,6 +30,14 @@ Die Jar liegt in `build/libs/` (die Datei ohne `-sources`).
 | Kein Item-Absenken nach Schlägen | Item bleibt oben (kein Cooldown-Dip) | Mixin auf `PlayerEntity.getAttackCooldownProgress`, nur lokaler Client-Spieler |
 | Kein Cooldown-Indikator am Fadenkreuz | ausgeblendet (wie Bedrock) | gleicher Mixin |
 | Kein erneutes "Hochfahren" bei Komponentenänderung (z. B. Haltbarkeit) | Item bleibt stehen | Mixin auf `HeldItemRenderer.shouldSkipHandAnimationOnSwap` |
+| Item-Pose (Position, Neigung, Größe) | per Regler einstellbar, spiegelt sich für Links-/Rechtshänder | Mixin auf `HeldItemRenderer.applyEquipOffset` |
+| Seitlicher Schwungbogen Richtung Bildmitte | per Regler einstellbar | Mixin auf `HeldItemRenderer.applySwingOffset` |
+
+## Menü
+
+Taste **B** öffnet das Menü mit zwei Seiten: *Funktionen* (Hauptschalter AN/AUS und jede Funktion einzeln)
+und *Pose & Schwung* (Regler, Vorgaben "Standard" und "Java-Werte"). Zusätzlich gibt es unter Steuerung eine
+unbelegte Taste *Schnell an/aus*, die den Hauptschalter umlegt und den Zustand in der Actionbar anzeigt.
 
 Bei AUS laufen alle Mixins direkt in den Originalcode, das Verhalten ist identisch zu Java.
 
